@@ -21,7 +21,7 @@ _Nope _
 _That depends on your knowledge of VBA and of course HTML/CSS/(js). But the package you can download from this repo is a very nice starting place. Do reed the included docs though. (The docs are a work in progress to ;) )_  
 
 ### First things first. 
-Since Handleview is only just released, and i seem to be the first one to actually work with it, this wiki will -at first - mainly be a place for short code snippets, brainf*rts etc.In time it will have tutorials to.
+Since Handleview is only just released, and i seem to be the first to actually work with it (besides the author of course ;), this wiki will - at first - mainly be a place for short code snippets, brainf*rts etc.In time it will have tutorials to.
 
 ### Production Ready?
 I'm exploring HandleView to the limits and - yes - there are bugs. But bugs are a natural flow of development, and the author of Handleview - Alain - is very willing to discuss -and fix- them. 
