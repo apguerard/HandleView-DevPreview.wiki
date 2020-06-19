@@ -10,16 +10,17 @@ You want your users to work with a User Interface that they know ( a website ) ?
 
 HandleView is a framework that let's you create a website from your MS Access data.
 
-**Do i need a server ?**
-Nope
-
-**So i can use all html,css and javascript that i want to build an interface?**
+**Do i need a server ?**  
+_Nope _  
+**So i can use all html,css and javascript that i want to build an interface?**  
+ _Well...Yes and No. You see HandleView uses the WebBrowser-Control build into MS Access and that Control is - kinda - like IE-11. So with polyfills, tweaking and patience you can do pretty much all you want._  
+**Is it difficult to build something ?**  
+_That depends on your knowledge of VBA and of course HTML/CSS/(js). But the package you can download from this repo is a very nice starting place. Do reed the included docs though._  
 
 ### First things first. 
-Since Handleview is only just released, this wiki is not very helpfull right now.
+Since Handleview is only just released, and i seem to be the first one to actually work with it this wiki will -at first - mainly be a place for short code snippets, brainf*rts etc.
 
-
-I (Stefdv) am exploring HandleView to the limits and - yes - there are bugs. But bugs are a natural flow of development, and the author of Handleview - Alain - is very willing to discuss -and fix- them. 
+I'm exploring HandleView to the limits and - yes - there are bugs. But bugs are a natural flow of development, and the author of Handleview - Alain - is very willing to discuss -and fix- them. 
 That being said...
 
 ### What can i (hope) to find in this wiki
