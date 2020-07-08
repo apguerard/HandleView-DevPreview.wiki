@@ -79,7 +79,6 @@ We should now have;
 
 That's it... our component is ready ! <br>
 The only thing left to do is actually use it...
-> Well... we have to do one more thing, but we get to that in a moment<br>
 
 We need to create a menu link to open the page.
 * Open the file (HTML) "\components\topBarComponent\topBar.component.html"
@@ -98,6 +97,26 @@ We need to create a menu link to open the page.
  * "xhv-eventlistener" tells HandleView it needs to treat this as an interactive element.
  * "xhv-event='click'" tells HandleView what kind of interaction it is going to be
  * "xhv-eventhandler='navigateFirstPage'" is the function we are going to call in our VBA component
- > That's right, we haven't created that function yet. I wanted to go through the minimal steps to create a component
+ 
+Wait! A function called 'navigateFirstPage' ?? Where can i find that function ?
+Well... we'll have to create it...
+The place where we call this function - in this case the **template** for component 'topBarComponent' - determines where this function should be. 
+In this case it is expected to be in the component 'topBarComponent'. So let's do that.
 
+In MS Access open the class 'c_TopBar_Component' and scroll all the way down until you find 
+```
+Public Function navigateHome(ParamArray args() As Variant) As Boolean
+    xhvRouter.navigate "home/{'id':1}"
+End Function
+```
+Copy this function , paste it underneath and make the following changes
+```
+Public Function navigateFirstPage(ParamArray args() As Variant) As Boolean
+    xhvRouter.navigate "myFirstPage"
+End Function
+```
+* The function name is the same name we used in the link as `xhv-eventhandler`
+* The name after `xhvRouter.navigate` is the same name we used in our router configuration as `oRoute.path = "myFirstPage"`
 
+Cool!  Save everything and start your App.
+Next time we are going to do something useful with our 'first page' 
