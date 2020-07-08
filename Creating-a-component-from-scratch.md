@@ -6,7 +6,7 @@ Let's create some components from scratch. We start with a 'Page' component, and
 * Everything is case-sensitive, so if you are typing things over from these tutorials make sure you pay attention to uppercase and lowercase
 * I like to use 'camelCase' syntax, and i'm not about to start any arguments about that.
 * In VBA i follow Alain's naming conventions ( prefixing Models wit 'm_', Classes with 'c_' etc)
-* I assume you have at least some experience with VBA and the difference between classes and modules.
+* I assume you have at least some experience with VBA and understand the difference between classes and modules.
 
 ### The HTML template;
 Each component must have a HTML template, so let's start with that.
