@@ -98,8 +98,8 @@ We need to create a menu link to open the page.
  * "xhv-event='click'" tells HandleView what kind of interaction it is going to be
  * "xhv-eventhandler='navigateFirstPage'" is the function we are going to call in our VBA component
  
-Wait! A function called 'navigateFirstPage' ?? Where can i find that function ?
-Well... we'll have to create it...
+Wait! A function called 'navigateFirstPage' ?? Where can i find that function ?<br>
+Well... we'll have to create it...<br>
 The place where we call this function - in this case the **template** for component 'topBarComponent' - determines where this function should be. 
 In this case it is expected to be in the component 'topBarComponent'. So let's do that.
 
@@ -119,4 +119,9 @@ End Function
 * The name after `xhvRouter.navigate` is the same name we used in our router configuration as `oRoute.path = "myFirstPage"`
 
 Cool!  Save everything and start your App.
+### But why all this trouble to show a page?
+You are right...there is absolutely no reason why we should do this just to show a simple page. 
+
+**You should only create a component if it needs to interact with data from MS Access**<br>
+But remember...this was just your first step in the HandleView world...
 Next time we are going to do something useful with our 'first page' 
