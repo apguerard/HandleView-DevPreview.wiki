@@ -41,6 +41,42 @@ That's it for the html part...let's go to MS Access
 ```
       Select Case UCase(componentName)
         'add line here
-       Case "PAGEMYFIRSTPAGE"
+       Case "PAGEMYFIRSTPAGE" 
+        Set createComponent = New c_Page_MyFirstPage
 
 ```
+> Note: the name you use at `Case ` is the name you put in your component at `Const COMPONENT_NAME_TYPE As String` in Uppercase.<br>
+The name you use at `Set createComponent` is the name of the class file
+
+* Open the module `mod_xhvConfigRouter` 
+* add the following 
+```
+Public Sub configureRoutes()
+
+    Dim oRoutes As Collection
+    Dim oRoute As xhvRoute
+    Set oRoutes = New Collection
+
+   'add these lines here
+
+    Set oRoute = New xhvRoute
+    oRoute.path = "myFirstPage"
+    oRoute.routerPortName = "content"
+    oRoute.componentName = "pageMyFirstPage"
+    oRoute.exitGate = ""
+    oRoute.securityGate = ""
+    oRoutes.Add oRoute
+```
+Okay, let's recap;
+We should now have; 
+* a class named "c_Page_MyFirstPage"
+   *  with component name "pageMyFirstPage"
+   *  that points to our html template at "\components\Pages\page.myfirstpage.html"
+* we configured a route named "myFirstPage"
+   *  that will render component "pageMyFirstPage" inside a routerport named "content"
+   > Note: that `xhv-routerport` is already placed in "components\appComponent\app.component.html" , our main component
+* we registered our component in `xhvComponentFactory"
+
+That's it... our component is ready ! 
+The only thing left to do is actually use it...
+ 
