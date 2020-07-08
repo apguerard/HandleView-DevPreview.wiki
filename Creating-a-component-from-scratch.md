@@ -27,7 +27,7 @@ Each component must have a HTML template, so let's start with that.
 That's it for the html part...let's go to MS Access
 
 ### The VBA Component
-* Open the database "HandleView.DevPreview.0.0.1.accdb" and then go to the editor  )
+* Open the database "HandleView.DevPreview.0.0.1.accdb" and then go to the editor  
 * import the class file "c_ComponentTemplate.cls" from the vba folder.
 * rename it to "c_Page_MyFirstPage"
 * Open the file and make the following changes (it's at the top of the class);
@@ -36,3 +36,11 @@ That's it for the html part...let's go to MS Access
    Const TEMPLATE_URL As String = "components\Pages\page.myfirstpage.html"
 ```
 **Make sure the path points to the html template we just created**
+* Open the class "xhvComponentFactory"
+* In here you'll find a 'Select Case' statement, add the following lines to it 
+```
+      Select Case UCase(componentName)
+        'add line here
+       Case "PAGEMYFIRSTPAGE"
+
+```
