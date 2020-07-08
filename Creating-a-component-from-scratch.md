@@ -103,6 +103,8 @@ We need to create a menu link to open the page.
  * "xhv-eventlistener" tells HandleView it needs to treat this as an interactive element.
  * "xhv-event='click'" tells HandleView what kind of interaction it is going to be
  * "xhv-eventhandler='navigateFirstPage'" is the function we are going to call in our VBA component
+ * "xhv-params=''" We are going to have a lot of fun with this one...in later episodes. For now, leave it the way it is.
+> Note: although the attribute `xhv-params' is an empty string, it MUST be placed. ATM Handleview always expect this attribute.
  
 Wait! A function called 'navigateFirstPage' ?? Where can i find that function ?<br>
 Well... we'll have to create it...<br>
