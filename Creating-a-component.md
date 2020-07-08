@@ -8,13 +8,17 @@ Let's create some components from scratch. We start with a 'Page' component, and
 * In VBA i follow Alain's naming conventions ( prefixing Models wit 'm_', Classes with 'c_' etc)
 
 ### Here we go;
-A component must have a HTML template, so let's start with that.
-* In the folder components, create a new folder 'Pages'
-* In this folder create a file 'page.myfirstpage.html' and paste this html in it;
+Each component must have a HTML template, so let's start with that.
+* Create the file "/components/Pages/page.myfirstpage.html"
+* paste this html in it;
 ```
-    <component id="" class="flex-grow-1">
+    <component class="flex-grow-1">
       <div class=" p-5">
         <div class="xhv-title">This is my first page./div>
       </div>
     </component>
 ```
+ A few things to notice here:
+* A template starts with `<component>` and MUST be on line 1 of the file
+* The component tag **will be part of your final html**. So if you need to style it...do it!
+> Note: the tag can be named anything you want as long as you don't use official HTML tagnames, so `<pagecomponent>` is also valid )
