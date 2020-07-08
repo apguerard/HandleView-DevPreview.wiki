@@ -8,6 +8,12 @@ Let's create some components from scratch. We start with a 'Page' component, and
 * In VBA i follow Alain's naming conventions ( prefixing Models wit 'm_', Classes with 'c_' etc)
 * I assume you have at least some experience with VBA and understand the difference between classes and modules.
 
+**And a view experiences**
+* In your HTML editor make sure that tabs are inserted as spaces. Vba does not like tabs!
+* Use some pen and paper to write down the different name variations you'll be using, because in VBA you'll be jumping between a view files where you'll need them.
+* Make a pure HTML version of your website...The WebbrowserControl does not have developer tools, so debugging the html/javascript inside MS Access is a real pain.
+* Have an 'open mind' , always remember that you are building an MS Access application, not a website. Some methods to get stuff working may seem a little verbose.
+
 ### The HTML template;
 Each component must have a HTML template, so let's start with that.
 * Create the file "/components/Pages/page.myfirstpage.html"
