@@ -77,6 +77,27 @@ We should now have;
    > Note: that `xhv-routerport` is already placed in "components\appComponent\app.component.html" , our main component
 * we registered our component in `xhvComponentFactory"
 
-That's it... our component is ready ! 
+That's it... our component is ready ! <br>
 The only thing left to do is actually use it...
- 
+> Well... we have to do one more thing, but we get to that in a moment<br>
+
+We need to create a menu link to open the page.
+* Open the file (HTML) "\components\topBarComponent\topBar.component.html"
+* add a link just below the "Home" link
+```
+ <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="#" xhv-eventlistener xhv-event="click" xhv-eventhandler="navigateHome" xhv-params="">Home<span class="sr-only"(current)</span></a>
+      </li>
+   <!-- add our link here -->
+     <li class="nav-item active">
+      <a class="nav-link" href="#" xhv-eventlistener xhv-event="click" xhv-eventhandler="navigateFirstPage" xhv-params="">My first page</a>
+     </li>
+```
+ Let's run this through;
+ * "xhv-eventlistener" tells HandleView it needs to treat this as an interactive element.
+ * "xhv-event='click'" tells HandleView what kind of interaction it is going to be
+ * "xhv-eventhandler='navigateFirstPage'" is the function we are going to call in our VBA component
+ > That's right, we haven't created that function yet. I wanted to go through the minimal steps to create a component
+
+
