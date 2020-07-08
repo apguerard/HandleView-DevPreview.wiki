@@ -55,7 +55,7 @@ That's it for the html part...let's go to MS Access
 The name you use at `Set createComponent` is the name of the class file
 
 * Open the module `mod_xhvConfigRouter` 
-* add the following 
+* add the following on the position that says "add these lines here"
 ```
 Public Sub configureRoutes()
 
