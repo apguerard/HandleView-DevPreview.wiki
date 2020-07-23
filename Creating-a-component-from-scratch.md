@@ -10,7 +10,7 @@ Let's create some components from scratch. We start with a 'Page' component, and
 
 **And a few experiences**
 * In your HTML editor make sure that tabs are inserted as spaces. Vba does not like tabs!
-* Use some pen and paper to write down the different name variations you'll be using, because in VBA you'll be jumping between a view files where you'll need them.
+* Use some pen and paper to write down the different name variations you'll be using, because in VBA you'll be jumping between a few files where you'll need them.
 * Make a pure HTML version of your website...The WebbrowserControl does not have developer tools, so debugging the html/javascript inside MS Access is a real pain.
 * Have an 'open mind' , always remember that you are building an MS Access application, not a website. Some methods to get stuff working may seem a little verbose.
 
